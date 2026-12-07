@@ -4,6 +4,25 @@ New to Python? [Open your first notebook](https://colab.research.google.com/gith
 
 The [data types pilot](../Python_Data_Types_Pilot.ipynb) and [campus lunch lesson](../Python_Operators_and_Strings.ipynb) offer additional practice for lessons 02–04.
 
+## Choose your route
+
+**Core analytics path.** Follow the lessons below for a first portfolio. Each core notebook ends with a direct link to the next one.
+
+| Stage | Lessons in order |
+|---|---|
+| Price a purchase | [00 Getting Started](01_Student_Notebooks/00_Getting_Started.ipynb) · [01 Introduction to Python](01_Student_Notebooks/01_Introduction_to_Python.ipynb) · [02 Variables and Data Types](01_Student_Notebooks/02_Variables_and_Data_Types.ipynb) · [03 Operators](01_Student_Notebooks/03_Operators.ipynb) · [04 Strings](01_Student_Notebooks/04_Strings.ipynb) |
+| Organize records | [05 Lists](01_Student_Notebooks/05_Lists.ipynb) · [08 Dictionaries](01_Student_Notebooks/08_Dictionaries.ipynb) · [09 Conditionals](01_Student_Notebooks/09_Conditionals.ipynb) · [10 Loops](01_Student_Notebooks/10_Loops.ipynb) · [11 Functions](01_Student_Notebooks/11_Functions.ipynb) |
+| Check and clean data | [15 Python Error Types](01_Student_Notebooks/15_Python_Error_Types.ipynb) · [16 Dates and Times](01_Student_Notebooks/16_Dates_and_Times.ipynb) · [17 Exception Handling](01_Student_Notebooks/17_Exception_Handling.ipynb) · [19 File Handling](01_Student_Notebooks/19_File_Handling.ipynb) |
+| Report a decision | [24 Statistics and NumPy](01_Student_Notebooks/24_Statistics_and_NumPy.ipynb) · [25 Pandas](01_Student_Notebooks/25_Pandas.ipynb) · [30 Course Review](01_Student_Notebooks/30_Course_Review.ipynb) · [Final project](04_Practical_Projects/Final_Data_Analytics_Project.ipynb) |
+
+**Stretch lessons.** Explore the remaining topics when you need them, including higher-order functions, web applications, MongoDB and APIs. The full sequence is listed below.
+
+| Portfolio milestone | What to keep |
+|---|---|
+| Lesson 05 · Lists | An original sales log, a corrected copy, and a short audit note in riel |
+| Lesson 25 · Pandas | A branch sales table that reconciles to the checked log |
+| Final project | A promotion recommendation with supporting numbers from a separate USD dataset |
+
 ## First calculations
 
 Read a café receipt, name its fields, and calculate a bill.
